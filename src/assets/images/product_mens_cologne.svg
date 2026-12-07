@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F6F2F4"/>
+  <ellipse cx="200" cy="338" rx="92" ry="16" fill="#1E293B" fill-opacity="0.14"/>
+  <rect x="136" y="138" width="128" height="190" rx="18" fill="url(#cologneBody)" stroke="#1E293B" stroke-width="2.5"/>
+  <rect x="148" y="150" width="104" height="166" rx="12" fill="url(#cologneInner)" opacity="0.88"/>
+  <rect x="172" y="114" width="56" height="24" rx="5" fill="#475569"/>
+  <rect x="160" y="64" width="80" height="52" rx="10" fill="url(#capGrad)"/>
+  <rect x="160" y="64" width="80" height="10" rx="5" fill="#94A3B8" opacity="0.45"/>
+  <rect x="158" y="188" width="84" height="68" rx="8" fill="#0F172A" fill-opacity="0.82" stroke="#D4AF37" stroke-opacity="0.6" stroke-width="1.5"/>
+  <text x="200" y="218" text-anchor="middle" fill="#F8FAFC" font-family="sans-serif" font-size="14" font-weight="700" letter-spacing="2">NOIR</text>
+  <text x="200" y="236" text-anchor="middle" fill="#E2E8F0" font-family="sans-serif" font-size="10" letter-spacing="1.5">POUR HOMME</text>
+  <path d="M148 164L168 150V314L148 302V164Z" fill="white" fill-opacity="0.12"/>
+  <defs>
+    <linearGradient id="cologneBody" x1="136" y1="138" x2="264" y2="328" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#334155"/>
+      <stop offset="0.5" stop-color="#1E293B"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="cologneInner" x1="148" y1="150" x2="252" y2="316" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#475569"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="capGrad" x1="160" y1="64" x2="240" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#334155"/>
+      <stop offset="0.5" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+</svg>

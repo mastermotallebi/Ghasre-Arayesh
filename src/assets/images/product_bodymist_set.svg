@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#FAF4F7"/>
+  <ellipse cx="200" cy="342" rx="106" ry="14" fill="#9D174D" fill-opacity="0.12"/>
+  <!-- Body Mist Bottle -->
+  <rect x="114" y="132" width="84" height="196" rx="22" fill="url(#mistBottle)" stroke="#F472B6" stroke-width="1.5"/>
+  <rect x="136" y="84" width="40" height="48" rx="8" fill="#FBCFE8" stroke="#EC4899" stroke-width="1.5"/>
+  <rect x="144" y="102" width="24" height="30" fill="#D4AF37"/>
+  <rect x="128" y="188" width="56" height="74" rx="10" fill="white" fill-opacity="0.9"/>
+  <text x="156" y="220" text-anchor="middle" fill="#9D174D" font-family="sans-serif" font-size="10" font-weight="700">MIST</text>
+  <text x="156" y="236" text-anchor="middle" fill="#6B5B65" font-family="sans-serif" font-size="8">250 ml</text>
+  <!-- Lotion Tube -->
+  <path d="M218 148H290L280 318C280 324 274 328 268 328H240C234 328 228 324 228 318L218 148Z" fill="url(#lotionTube)"/>
+  <rect x="234" y="328" width="40" height="14" rx="4" fill="#C81E68"/>
+  <rect x="232" y="198" width="44" height="54" rx="8" fill="white" fill-opacity="0.9"/>
+  <text x="254" y="228" text-anchor="middle" fill="#1C151A" font-family="sans-serif" font-size="9" font-weight="700">LOTION</text>
+  <defs>
+    <linearGradient id="mistBottle" x1="114" y1="132" x2="198" y2="328" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FCE7F3"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="lotionTube" x1="218" y1="148" x2="290" y2="328" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBCFE8"/>
+      <stop offset="1" stop-color="#EC4899" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+</svg>

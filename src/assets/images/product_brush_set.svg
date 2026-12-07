@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#FAF5F7"/>
+  <ellipse cx="200" cy="345" rx="110" ry="14" fill="#1E3A5F" fill-opacity="0.1"/>
+  <!-- Large Powder Brush (Left) -->
+  <g transform="rotate(-10 130 220)">
+    <path d="M92 122C92 84 114 58 130 58C146 58 168 84 168 122L152 146H108L92 122Z" fill="url(#bristle1)"/>
+    <rect x="108" y="144" width="44" height="46" rx="4" fill="#1E3A5F"/>
+    <rect x="114" y="190" width="32" height="148" rx="12" fill="url(#coralHandle)"/>
+  </g>
+  <!-- Foundation Brush (Center) -->
+  <g>
+    <path d="M174 116C174 84 188 64 200 64C212 64 226 84 226 116L216 140H184L174 116Z" fill="url(#bristle2)"/>
+    <rect x="184" y="140" width="32" height="44" rx="4" fill="#1E3A5F"/>
+    <rect x="189" y="184" width="22" height="156" rx="10" fill="url(#coralHandle)"/>
+  </g>
+  <!-- Blending Brush (Right) -->
+  <g transform="rotate(10 270 220)">
+    <path d="M250 128C250 100 260 82 270 82C280 82 290 100 290 128L282 148H258L250 128Z" fill="url(#bristle2)"/>
+    <rect x="258" y="148" width="24" height="40" rx="4" fill="#1E3A5F"/>
+    <rect x="262" y="188" width="16" height="148" rx="8" fill="url(#coralHandle)"/>
+  </g>
+  <defs>
+    <linearGradient id="bristle1" x1="130" y1="58" x2="130" y2="146" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#271D20"/>
+      <stop offset="0.55" stop-color="#6B4F4B"/>
+      <stop offset="1" stop-color="#F5E6DC"/>
+    </linearGradient>
+    <linearGradient id="bristle2" x1="200" y1="64" x2="200" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#271D20"/>
+      <stop offset="0.6" stop-color="#7D5C54"/>
+      <stop offset="1" stop-color="#F2DFD3"/>
+    </linearGradient>
+    <linearGradient id="coralHandle" x1="189" y1="184" x2="211" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FB7185"/>
+      <stop offset="1" stop-color="#F4A28C"/>
+    </linearGradient>
+  </defs>
+</svg>

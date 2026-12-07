@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F7F3F6"/>
+  <ellipse cx="200" cy="342" rx="95" ry="13" fill="#231924" fill-opacity="0.12"/>
+  <!-- Mascara Tube -->
+  <rect x="128" y="106" width="48" height="222" rx="14" fill="url(#mascaraBody)"/>
+  <rect x="128" y="106" width="48" height="62" rx="12" fill="#C81E68"/>
+  <rect x="128" y="162" width="48" height="8" fill="#EAB308" fill-opacity="0.75"/>
+  <!-- Mascara Wand -->
+  <rect x="206" y="72" width="32" height="58" rx="8" fill="#231924"/>
+  <rect x="219" y="130" width="6" height="122" fill="#94A3B8"/>
+  <path d="M210 250C210 245 234 245 234 250L231 312C231 320 213 320 213 312L210 250Z" fill="#18181B"/>
+  <!-- Eyeliner Pen -->
+  <rect x="266" y="122" width="22" height="206" rx="11" fill="#231924"/>
+  <path d="M277 82L284 122H270L277 82Z" fill="#18181B"/>
+  <rect x="266" y="182" width="22" height="16" fill="#C81E68"/>
+  <defs>
+    <linearGradient id="mascaraBody" x1="128" y1="106" x2="176" y2="328" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#312333"/>
+      <stop offset="1" stop-color="#140F15"/>
+    </linearGradient>
+  </defs>
+</svg>

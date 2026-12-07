@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F8F4F5"/>
+  <ellipse cx="200" cy="340" rx="76" ry="14" fill="#4A2C2A" fill-opacity="0.12"/>
+  <rect x="148" y="140" width="104" height="192" rx="18" fill="url(#foundationGlass)" stroke="#E5CFC5" stroke-width="2"/>
+  <rect x="158" y="152" width="84" height="166" rx="12" fill="url(#foundationShade)"/>
+  <rect x="166" y="196" width="68" height="62" rx="6" fill="white" fill-opacity="0.88"/>
+  <text x="200" y="222" text-anchor="middle" fill="#1C151A" font-family="sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">SILK SKIN</text>
+  <text x="200" y="240" text-anchor="middle" fill="#6B5B65" font-family="sans-serif" font-size="9">SPF 15 · 30ml</text>
+  <!-- Pump Neck -->
+  <rect x="176" y="116" width="48" height="24" rx="4" fill="#D4A373"/>
+  <rect x="186" y="84" width="28" height="32" rx="6" fill="#231924"/>
+  <path d="M214 90H234C237 90 239 92 239 95C239 98 237 100 234 100H214V90Z" fill="#231924"/>
+  <rect x="162" y="156" width="14" height="156" rx="7" fill="white" fill-opacity="0.22"/>
+  <defs>
+    <linearGradient id="foundationGlass" x1="148" y1="140" x2="252" y2="332" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDFC"/>
+      <stop offset="1" stop-color="#F3EAE6"/>
+    </linearGradient>
+    <linearGradient id="foundationShade" x1="158" y1="152" x2="242" y2="318" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E7C2A8"/>
+      <stop offset="1" stop-color="#CFA080"/>
+    </linearGradient>
+  </defs>
+</svg>
